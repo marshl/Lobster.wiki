@@ -1,6 +1,8 @@
 For the following examples, the following file will be used
-C:\Users\Admin\CodeSource\ResourceTypes\SubFolder\MY_RESOURCE.xml
-Where CodeSource is the directory that contains the LobsterConfig.xml file and ResourceTypes is the DirectoryDescriptor folder.
+
+`C:\Users\Admin\CodeSource\ResourceTypes\SubFolder\MY_RESOURCE.xml`
+
+Where "CodeSource" is the directory that contains the LobsterConfig.xml file and "ResourceTypes" is the DirectoryDescriptor folder.
 
 ## :p_filename (MY_RESOURCE.xml)
 Contains the full name of the file
